@@ -1,0 +1,10 @@
+{
+  "name": "我的客户 CRM",
+  "short_name": "客户CRM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#101827",
+  "description": "个人汽车销售客户管理工具",
+  "icons": []
+}
